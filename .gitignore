@@ -1,0 +1,11 @@
+# Archivos ejecutables y objetos
+*.exe
+*.o
+*.obj
+
+# Configuración del editor
+.vscode/
+
+# Archivos temporales del sistema
+Thumbs.db
+.DS_Store
